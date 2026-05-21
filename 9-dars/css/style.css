@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+}
+.header {
+    height: 672px;
+    background-image: url(../img/Hero\ area\ image.png);   
+    background-size: cover;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+}
+.navbar_links {
+    display: flex;
+    gap: 40px;
+}
+.navbar_links-link {
+    color: #a6a2a2;
+    font-family: "Open Sans", sans-serif;
+}
+.navbar_links-link:hover {
+    color: #FF4B32;
+    cursor: pointer;
+}
+.ab {
+    color: #FF4B32;
+}
+.navbar_icons {
+    display: flex;
+    gap: 30px;
+}
+.main {
+    margin-top: 100px;
+}
+.main_heading {
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 700;
+    font-size: 58px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.main_paragraph {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    opacity: 80%;
+    margin-top: 30px;
+}
+.main_button {
+    border-radius: 5px;
+    padding: 16px 35px 16px 30px;
+    margin-top: 30px;
+    background-color: #FF4B32;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 160%;
+    letter-spacing: 0%;
+}
+.main_button:hover {
+    background-color: #c2b9b9;
+    color: black;
+    cursor: pointer;
+}

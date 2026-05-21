@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+/*  Navbar */
+.navbar {
+  width: 1200px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+}
+.navbar_links {
+  display: flex;
+  gap: 40px;
+}
+.navbar_links-link {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: black;
+}
+.navbar_links-link:hover {
+  color: dodgerblue;
+}
+input {
+  width: 400px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 62px;
+  background-color: #F0F0F0;
+}
+.navbar_icons {
+  display: flex;
+  gap: 10px;
+}
+.fa-solid {
+  font-size: 20px;
+}
+.fa-solid:hover {
+  color: dodgerblue;
+}
+/* Main */
+.main {
+  width: 100%;
+  background-image: url(../img/Rectangle\ 2.png);
+  background-size: cover;
+  height: 600px;
+}
+.main-ma {
+  width: 1200px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+.main-ma > h1 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 64px;
+  line-height: 64px;
+  letter-spacing: 0%;
+}
+.main-ma > p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: #00000099;
+  margin-top: 15px;
+}
+.main-ma > button {
+  padding: 12px 54px;
+  background-color: black;
+  color: white;
+  border-top-left-radius: none;
+  border-radius: 50px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  border: none;
+}
+.main-ma > button:hover {
+  background-color: dodgerblue;
+  border: none;
+  cursor: pointer;
+}
+.numbers {
+  display: flex;
+}
+.number1, .number2, .number3 {
+  width: 170px;
+}
+.number2, .number3 {
+  padding-left: 20px;
+}
+.number1, .number2 {
+  border-right: 1px solid #00000099;
+}
+.numbers p {
+  color: #00000099;
+  font-size: 16px;
+  margin-top: 5px;
+}
+/*  Brands */
+.brands {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 30px 10px;
+  background-color: black;
+}
+.versace img {
+  width: 150px;
+}
+.zara img {
+  width: 100px;
+}

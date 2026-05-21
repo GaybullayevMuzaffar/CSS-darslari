@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+}
+
+.box {
+    width: 300px;
+    height: 300px;
+    color: dodgerblue;
+    background-color: white;
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#card {
+    width: 300px;
+    height: 300px;
+    color: pink;
+    background-color: #ff0000;
+    text-align: center;
+}
+
+p {
+    color: blueviolet;
+    font-size: 24px;
+    display: inline;
+}

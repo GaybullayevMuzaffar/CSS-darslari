@@ -1,0 +1,51 @@
+* {
+    font-family: sans-serif;
+    text-align: center;
+}
+/* ///////////////////////////////// */
+
+h1 {
+    color: blue;
+}
+
+/* ///////////////////////////////// */
+
+.paragraph1_1 {
+    color: green;
+}
+p {
+    color: purple;
+}
+
+/* ///////////////////////////////// */
+
+#paragraph2 {
+    color: red;
+}
+.paragraph2_2 {
+    color: blue;
+}
+p {
+    color: violet;
+}
+
+/* ///////////////////////////////// */
+
+#paragraph3 {
+    color: pink;
+}
+.paragraph3_3 {
+    color: black;
+}
+p {
+    color: grey;
+}
+
+/* ///////////////////////////////// */
+
+#paragraph4 {
+    color: black;
+}
+.paragraph4_4 {
+    color: pink !important;
+}

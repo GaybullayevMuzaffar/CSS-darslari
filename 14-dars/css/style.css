@@ -1,0 +1,48 @@
+body {
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+}
+div {
+    width: 95px;
+    height: 95px;
+    margin-top: 20px;
+    background-color: rgb(199, 0, 199);
+    transition: linear all 3s;
+}
+.box1:hover {
+    transform: translateX(100px);
+    transition: 2s;
+}
+.box2:hover {
+    transform: rotate(360deg);
+    transition: 2s;
+}
+.box3:hover {
+    transform: rotateX(360deg);
+    transition: 2s;
+}
+.box4:hover {
+    transform: rotateY(360deg);
+    transition: 2s;
+}
+.box5:hover {
+    transform: scaleX(1.5);
+    transition: 2s;
+}
+.box6:hover {
+    transform: scale(1.2);
+    transition: 2s;
+}
+.box7:hover {
+    transform: skewX(30deg);
+    transition: 2s linear;
+}
+.box8:hover {
+    transform: skewY(30deg);
+    transition: 2s linear;
+}
+.box9:hover {
+    transform: skew(30deg, 30deg);
+    transition: 2s;
+}

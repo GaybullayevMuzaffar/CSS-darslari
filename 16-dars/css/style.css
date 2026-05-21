@@ -1,0 +1,218 @@
+/* ---------------------------------------- */
+    /* flex-direction: row; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column;  */
+    /* flex-direction: column-reverse; */
+/* ---------------------------------------- */
+    /* flex-wrap: nowrap; */
+    /* flex-wrap: wrap; */
+    /* flex-wrap: wrap-reverse; */
+/* ---------------------------------------- */
+    /* flex-flow: row-reverse wrap; */
+    /* flex-flow: row nowrap; */
+    /* flex-flow: column wrap-reverse; */
+    /* flex-flow: column-reverse wrap; */
+/* ---------------------------------------- */
+    /* justify-content: center; */
+    /* justify-content: end; */
+    /* justify-content: start; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+/* ---------------------------------------- */
+    /* align-items: center; */
+    /* align-items: end; */
+    /* align-items: start; */
+/* ---------------------------------------- */
+    /* align-content: center; */
+    /* align-content: start; */
+    /* align-content: end; */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1200px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navbar_links {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar_links-link {
+    text-decoration: none;
+    color: #3D3D3D;
+    font-size: 16px;
+}
+
+.navbar_links-link:hover {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.navbar_buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.fa-magnifying-glass {
+    font-size: 24px;
+    color: #3D3D3D;
+}
+
+.fa-cart-shopping {
+    font-size: 24px;
+    color: #3D3D3D;
+}
+
+.navbar_buttons-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #46A358;
+    color: white;
+}
+
+.navbar_buttons-btn:hover {
+    background-color: #117625;
+    cursor: pointer;
+}
+
+.gullar {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gul {
+    width: 220px;
+    height: 300px;
+    margin: 20px;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+}
+
+.gul:hover {
+    background-color: #FBFBFB;
+    cursor: pointer;
+}
+
+.gul > img {
+    width: 100%;
+    height: 200px;
+}
+
+.gul > p {
+    margin-top: 15px;
+    font-size: 24px;
+    color: #3D3D3D;
+}
+
+.gul > span {
+    font-size: 24px;
+    color: #46A358;
+    display: block;
+    margin-top: 5px;
+}
+
+.blog {
+    display: flex;
+    flex-direction: column; 
+    margin-top: 50px;
+}
+
+.blog > h1 {
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 30px;
+    line-height: 16px;
+    letter-spacing: 0%;
+}
+
+.blog > p {
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #727272;
+    margin-top: 15px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.card {
+    width: 270px;
+    height: 350px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+}
+
+.card:hover {
+    background-color: #FBFBFB;
+}
+
+.card > img {
+    width: 100%;
+}
+
+.card > span {
+    color: #46A358;
+    display: inline-block;
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.card > h2 {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #3D3D3D;
+    margin-left: 12px;
+    margin-right: 12px;
+    margin-top: 5px;
+}
+
+.card > p {
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: 0%;
+    color: #727272;
+    margin-left: 12px;
+    margin-right: 12px;
+    margin-top: 5px;
+}
+
+.card > a {
+    text-decoration: none;
+    color: #3D3D3D;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    display: block;
+    margin-left: 12px;
+    margin-right: 12px;
+    margin-top: 5px;
+}
+
+.card > a:hover {
+    color: red;
+}
+

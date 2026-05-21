@@ -1,0 +1,61 @@
+.container {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+.box1, .box2 {
+    width: 300px;
+    height: 380px;
+    border: 1px solid rgb(231, 229, 229);
+    border-radius: 15px;
+    text-align: center;
+}
+.box1_icon {
+    text-align: center;
+}
+i {
+    font-size: 150px;
+}
+/* ////// HOVER ////// */
+.box1:hover,
+.box2:hover {
+    background-color: rgb(197, 192, 192);
+}
+.box1:hover .box1_heading {
+    color: orange;
+}
+.box2:hover .box2_heading {
+    color: blue;
+}
+.box1:hover .box1_paragraph,
+.box2:hover .box2_paragraph {
+    color: white;
+}
+
+/* ////// OVERFLOW ////// */
+.men-haqimda {
+    width: 400px;
+    height: 300px;
+    border: 1px solid rgb(100, 100, 100);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    text-align: center;
+    overflow: scroll;
+    margin-top: 20px;
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+.heading1 {
+    color: blue;
+}
+.paragraph1 {
+    color: dodgerblue;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,33 @@
+* {
+    font-family: sans-serif;
+}
+/* Inheritance */
+.bobo {
+    font-family: sans-serif;
+    color: red;
+}
+.ota1 {
+    color: blue;
+} 
+.bola1 {
+    color: green;
+}
+.ota2 {
+    color: yellow;
+}
+.qiz2 {
+    color: blueviolet;
+}
+/* Combinators */
+.ona1 p {
+    background-color: red;
+}
+.ona1 > h3 {
+    background-color: blue;
+}
+.ona1 + p {
+    background-color: green;
+}
+.buvi ~ h2 {
+    background-color: yellow;
+}

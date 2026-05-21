@@ -1,0 +1,66 @@
+*{
+    font-size: 24px;
+}
+.paragraph1 {
+    font-family: "Josefin Sans", sans-serif;
+}
+.paragraph2 {
+    font-family: "Poppins", sans-serif;
+}
+.paragraph3 {
+    font-family: "Montserrat", sans-serif;
+}
+.paragraph4 { 
+    font-family: "Roboto", sans-serif; 
+}
+.paragraph5 { 
+    font-family: "Lato", sans-serif; 
+}
+.paragraph6 { 
+    font-family: "Merriweather", sans-serif; 
+}
+.paragraph7 { 
+    font-family: "Playfair Display", sans-serif; 
+}
+.paragraph8 { 
+    font-family: "Fira Code", sans-serif; 
+}
+.paragraph9 { 
+    font-family: "Source Serif 4", sans-serif; 
+}
+.paragraph10 { 
+    font-family: "Raleway", sans-serif; 
+}
+.div {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin: 10px;
+}
+.fa-solid {
+    font-size: 30px;
+}
+.fa-home {
+    color: blue;
+}
+.fa-user {
+    color: dodgerblue;
+}
+.fa-envelope {
+    color: rgb(210, 210, 60);
+}
+.fa-phone {
+    color: green;
+}
+.fa-shopping-cart {
+    color:  rgb(71, 67, 67);
+}
+.fa-heart {
+    color: red;
+}
+.fa-star {
+    color: yellow;
+}
+.fa-cog {
+    color: gray;
+}
